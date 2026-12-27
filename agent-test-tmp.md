@@ -1,1 +1,0 @@
-Тест леджера — classic token
